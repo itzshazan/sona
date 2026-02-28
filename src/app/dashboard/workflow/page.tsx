@@ -14,7 +14,6 @@ import ReactFlow, {
   Position,
 } 
 from "reactflow";
-// @ts-expect-error -- CSS module resolved at runtime by bundler
 import "reactflow/dist/style.css";
 import { motion, AnimatePresence } from "framer-motion";
 import {
